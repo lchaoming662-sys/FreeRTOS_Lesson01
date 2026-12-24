@@ -1,0 +1,10 @@
+/ESP8266/gateway_local.h
+/Debug/
+/Release/
+/build/
+*.elf
+*.hex
+*.bin
+*.map
+*.list
+*.launch
